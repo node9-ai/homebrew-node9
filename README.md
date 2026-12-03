@@ -2,7 +2,7 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
-Homebrew tap for [Node9](https://github.com/node9-ai/node9-proxy) — the execution security layer for AI agents (Claude Code, Gemini CLI, Cursor, MCP Servers).
+Homebrew tap for [Node9](https://github.com/node9-ai/node9-proxy): the execution security layer for AI agents (Claude Code, Gemini CLI, Grok Build (Cursor), MCP servers).
 
 ## Install
 
