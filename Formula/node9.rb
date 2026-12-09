@@ -12,6 +12,14 @@ class Node9 < Formula
     bin.install_symlink Dir["#{libexec}/bin/*"]
   end
 
+  def caveats
+    <<~EOS
+      node9 sends anonymous usage counts once a day it runs: a random install ID,
+      OS, version and detected agents. No code, commands or paths.
+      Turn off: node9 telemetry off, or set NODE9_NO_TELEMETRY=1
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/node9 --version")
   end
