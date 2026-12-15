@@ -1,8 +1,8 @@
 class Node9 < Formula
   desc "IAM for your AI agents: decide what each one may do, and keep the record"
   homepage "https://github.com/node9-ai/node9-proxy"
-  url "https://registry.npmjs.org/@node9/proxy/-/proxy-2.95.1.tgz"
-  sha256 "a399d652ab10a876e2dce28213358f0d803e5a73a5d8df74936595e409e1200e"
+  url "https://registry.npmjs.org/@node9/proxy/-/proxy-2.96.0.tgz"
+  sha256 "18151d07ff9aaf91bcd36aafa0883523de199c46a4a8c70b4b61a904f3c89fed"
   license "Apache-2.0"
 
   depends_on "node"
